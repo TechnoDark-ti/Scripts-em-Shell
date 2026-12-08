@@ -1,105 +1,21 @@
-LICENÇA PRIVADA DE SOFTWARE — SCRIPTS EM SHELL
+MIT License
 
-Licenciador: MÁRCIO AUGUSTO BENTES MODA
-Endereço: ÓBIDOS - PA
-Licenciado: pessoa física ou jurídica a quem for concedida autorização por escrito.
-Data de vigência: 21/10/2025
-Email: marciomoda18@gmail.com
+Copyright (c) 2023 Márcio Moda
 
-1. Definições
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-1.1. "Software" significa o código-fonte, binários, documentação, scripts, bibliotecas e quaisquer arquivos, atualizações ou correções fornecidas pelo Licenciador.
-1.2. "Documento de Autorização" significa autorização escrita, datada e assinada pelo Licenciador, que especifica direitos concedidos ao Licenciado.
-1.3. "Distribuição" inclui qualquer forma de transferência, oferta, hospedagem, venda, sublicensa, publicação ou disponibilização do Software a terceiros.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-2. Concessão de Direitos
-
-2.1. Exceto conforme previsto nesta licença ou em um Documento de Autorização específico, o Licenciador retém todos os direitos, títulos e interesses sobre o Software.
-2.2. Salvo autorização expressa e por escrito do Licenciador, nenhum direito de uso, cópia, distribuição, modificação, sublicenciamento ou comercialização é concedido.
-
-3. Autorização Específica para Uso e Distribuição
-
-3.1. O Licenciador pode, a seu exclusivo critério, emitir um Documento de Autorização que:
-a) autorize o Licenciado a usar o Software sob termos definidos;
-b) permitir (ou negar) a Distribuição do Software;
-c) estabelecer condições, limitações, período, territórios e eventuais contraprestações financeiras.
-3.2. Qualquer autorização verbal é inválida — a autorização deve ser por escrito, datada e assinada por pessoa autorizada pelo Licenciador.
-
-4. Proibições
-
-4.1. Sem autorização expressa, o Licenciado não poderá:
-a) distribuir, publicar, vender ou sublicenciar o Software;
-b) incorporar o Software a produtos de terceiros;
-c) remover avisos de propriedade intelectual;
-d) divulgar o código-fonte a terceiros;
-e) criar trabalhos derivados, salvo quando expressamente permitido.
-
-5. Modificações e Trabalhos Derivados
-
-5.1. Modificações e trabalhos derivados do Software só poderão ser realizados se autorizados por escrito.
-5.2. Se autorizadas, as condições sobre titularidade, licenciamento e distribuição de derivados serão definidas no Documento de Autorização.
-
-6. Confidencialidade
-
-6.1. O Software é tratado como informação confidencial do Licenciador. O Licenciado concorda em não divulgar, reproduzir ou utilizar a informação confidencial para fins não autorizados.
-6.2. Exceções: informação que seja de domínio público sem violação, já conhecida pelo Licenciado ou exigida por lei (neste último caso o Licenciado deverá notificar o Licenciador, quando permitido).
-
-7. Propriedade Intelectual
-
-7.1. O Licenciador mantém todos os direitos de propriedade intelectual sobre o Software, inclusive direitos autorais, marcas e segredos comerciais.
-7.2. O Licenciado obterá apenas os direitos limitados e temporários expressamente previstos no Documento de Autorização.
-
-8. Taxas, Pagamentos e Condições Comerciais
-
-8.1. Quaisquer taxas, royalties ou compensações por uso/distribuição serão estabelecidas no Documento de Autorização.
-8.2. Falta de pagamento (se aplicável) poderá resultar na suspensão ou revogação da autorização.
-
-9. Auditoria e Conformidade
-
-9.1. Quando autorizado a distribuir, o Licenciador pode incluir cláusula permitindo auditoria razoável do uso e cópias por parte do Licenciado.
-9.2. O Licenciado concorda em fornecer, mediante solicitação, relatórios ou evidências de conformidade.
-
-10. Vigência e Rescisão
-
-10.1. Esta Licença entra em vigor na Data de Vigência e permanece até sua rescisão.
-10.2. O Licenciador pode rescindir imediatamente qualquer autorização concedida por escrito em caso de violação material pelo Licenciado.
-10.3. Após rescisão, o Licenciado deverá cessar todo uso e, conforme instruções do Licenciador, destruir ou devolver todas as cópias do Software.
-
-11. Efeitos da Rescisão
-
-11.1. Rescisão não afeta direitos acumulados antes da rescisão nem as cláusulas que, por sua natureza, devam sobreviver (por exemplo, confidencialidade, indenização, limitação de responsabilidade, lei aplicável).
-
-12. Garantia e Isenção de Responsabilidade
-
-12.1. O Software é fornecido "no estado em que se encontra" — sem garantias expressas ou implícitas, inclusive garantias de comercialização, adequação a uma finalidade específica ou não violação.
-12.2. O Licenciador não garante que o Software esteja livre de erros, vulnerabilidades ou que funcione sem interrupção.
-
-13. Limitação de Responsabilidade
-
-13.1. Em hipótese alguma o Licenciador será responsável por quaisquer danos incidentais, especiais, indiretos ou consequenciais decorrentes do uso ou incapacidade de uso do Software, mesmo se avisado da possibilidade de tais danos.
-13.2. Quando a lei aplicável não permitir tais limitações, a responsabilidade será limitada ao montante efetivamente pago pelo Licenciado ao Licenciador (se houver), ou a um valor razoável definido em acordo.
-
-14. Indenização
-
-14.1. O Licenciado concorda em indenizar, defender e isentar o Licenciador de reivindicações, perdas, danos, multas e despesas (incluindo honorários advocatícios) decorrentes de uso não autorizado, violação desta licença, má utilização ou distribuição não autorizada.
-
-15. Exportação
-
-15.1. O Licenciado concorda em cumprir todas as leis de controle de exportação aplicáveis. A autorização do Licenciador não exime o Licenciado de tais obrigações.
-
-16. Lei Aplicável e Foro
-
-16.1. Esta Licença será regida pelas leis de [PAÍS/ESTADO — ex.: Brasil; Estado de São Paulo], sem considerar conflitos de normas.
-16.2. Para dirimir controvérsias, as partes elegem o foro de [CIDADE/COMARCA], com renúncia a qualquer outro.
-
-17. Avisos
-
-17.1. Todo aviso relacionado a esta Licença deverá ser feito por escrito e entregue pessoalmente, por correio registrado ou por e-mail confirmado, para os endereços das partes indicados no preâmbulo ou no Documento de Autorização.
-
-18. Integralidade do Acordo
-
-18.1. Esta Licença, juntamente com quaisquer Documentos de Autorização, constitui o acordo integral entre as partes relativamente ao Software e substitui entendimentos prévios.
-
-19. Separabilidade
-
-19.1. Caso qualquer disposição seja considerada inválida, as demais permanecerão em pleno vigor e efeito.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
